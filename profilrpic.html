@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>harsha — Student & Developer</title>
+  <style>
+    :root {
+      --bg: #f6f7f9;
+      --card: #ffffff;
+      --text: #111827;
+      --muted: #6b7280;
+      --border: #e5e7eb;
+      --accent: #2563eb;
+      --accent-soft: #eff6ff;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 2rem 1rem 4rem;
+    }
+
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    /* Header */
+    header {
+      text-align: center;
+      margin-bottom: 2rem;
+    }
+
+    .avatar {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-size: 1.5rem;
+      font-weight: 700;
+      margin: 0 auto 1rem;
+    }
+
+    h1 {
+      font-size: 2rem;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.25rem;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 1rem;
+    }
+
+    /* Cards */
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1.5rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .card h2 {
+      font-size: 1.05rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin-bottom: 0.85rem;
+    }
+
+    p {
+      font-size: 0.96rem;
+    }
+
+    /* Skills */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+
+    .skill {
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 0.85rem;
+      font-weight: 500;
+      padding: 0.35rem 0.75rem;
+      border-radius: 999px;
+    }
+
+    /* Lists */
+    .item {
+      padding: 0.75rem 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .item:last-child {
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    .item-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.5rem;
+      margin-bottom: 0.2rem;
+    }
+
+    .item h3 {
+      font-size: 1rem;
+      font-weight: 600;
+    }
+
+    .year {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+
+    .muted {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    /* Contact */
+    .links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+    }
+
+    .links a {
+      text-decoration: none;
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 0.5rem 1rem;
+      border-radius: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .links a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.82rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="avatar">MM</div>
+      <h1>Mohd Moseen</h1>
+      <p class="subtitle">First-Year B.Tech Student · KLH University, Hyderabad</p>
+    </header>
+
+    <section class="card">
+      <h2>About Me</h2>
+      <p>
+        I'm a first-year B.Tech student at KLH University (Aziznagar Campus) based in Hyderabad.
+        I enjoy building things with code and hardware—from Java programming and web pages to
+        digital logic circuits and ESP32 prototypes.
+      </p>
+    </section><section class="card">
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="skill">Java</span>
+        <span class="skill">OOP &amp; Sorting</span>
+        <span class="skill">HTML &amp; CSS</span>
+        <span class="skill">JavaScript (DOM)</span>
+        <span class="skill">ESP32</span>
+        <span class="skill">Arduino IDE</span>
+        <span class="skill">LogiSim</span>
+        <span class="skill">Wokwi</span>
+        <span class="skill">GitHub</span>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Projects &amp; Coursework</h2>
+      <div class="item">
+        <div class="item-top">
+          <h3>Automated Home Roof Skylight Rain &amp; Wind Closer</h3>
+          <span class="year">2026</span>
+        </div>
+        <p class="muted">
+          Digital Design &amp; Computer Architecture group project built in LogiSim using 20+ logic gates.
+        </p>
+      </div>
+      <div class="item">
+        <div class="item-top">
+          <h3>Boolean Algebra Framework for Message Integrity</h3>
+          <span class="year">2026</span>
+        </div>
+        <p class="muted">
+          Academic project exploring Boolean logic applications for verifying message integrity.
+        </p>
+      </div>
+      <div class="item">
+        <div class="item-top">
+          <h3>ASTRAQUANT X Hackathon</h3>
+          <span class="year">2026</span>
+        </div>
+        <p class="muted">
+          Participated in technical problem-solving and team prototyping.
+        </p>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Certifications</h2>
+      <div class="item">
+        <div class="item-top">
+          <h3>CS202: Discrete Structures</h3>
+          <span class="year">Saylor Academy</span>
+        </div>
+      </div>
+      <div class="item">
+        <div class="item-top">
+          <h3>LFD110: Introduction to RISC-V</h3>
+          <span class="year">The Linux Foundation</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Connect</h2>
+      <div class="links">
+        <a href="mailto:your-email@example.com">Email</a>
+        <a href="https://github.com/" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://linkedin.com/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>© 2026 Mohd Moseen</p>
+    </footer>
+  </div>
+</body>
+</html>
